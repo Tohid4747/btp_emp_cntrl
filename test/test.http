@@ -1,0 +1,7 @@
+### Get Metadata
+
+Get http://localhost:4004/odata/v4/my-controller/$metadata
+
+### Get output Data
+
+Get  http://localhost:4004/odata/v4/my-controller/OutputData
